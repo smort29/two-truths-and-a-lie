@@ -13,12 +13,14 @@
     <p><label>Truth 1: <input type="text" id="truth1"></label></p>
     <p><label>Truth 2: <input type="text" id="truth2"></label></p>
     <p><label>Lie: <input type="text" id="lie"></label></p>
+    <p><label>Number of guessers: <input type="number" id="player-count" min="1" value="1"></label></p>
     <p id="error"></p>
     <button id="submit-btn">Submit</button>
   </section>
 
   <section id="cover-screen" hidden>
-    <p>Pass the device to your friend.</p>
+    <p id="cover-message">Pass the device to your friend.</p>
+    <p><label>Your name: <input type="text" id="player-name"></label></p>
     <button id="ready-btn">Ready</button>
   </section>
 
@@ -26,6 +28,7 @@
     <p>Which one is the lie?</p>
     <div id="choices"></div>
     <p id="result"></p>
+    <ul id="scores"></ul>
     <button id="play-again-btn" hidden>Play again</button>
   </section>
 
