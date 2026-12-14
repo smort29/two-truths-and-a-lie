@@ -1,0 +1,92 @@
+/* Page: one centered column with comfortable text. */
+body {
+  font-family: Georgia, "Trebuchet MS", sans-serif, system-ui;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #222;
+  background: #f5f5f5;
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* Each screen sits on a white card. */
+section {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Labels above their text boxes, boxes full width. */
+label {
+  display: block;
+  font-weight: bold;
+}
+
+input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 4px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+/* All buttons: large and easy to tap. */
+button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #3b5bdb;
+  color: white;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:hover {
+  background: #2f4ac0;
+}
+
+/* The statement buttons: stacked, with space between them. */
+#choices button {
+  margin-bottom: 10px;
+  background: #e7ebfb;
+  color: #222;
+  text-align: left;
+}
+
+#choices button:hover {
+  background: #d3daf7;
+}
+
+/* After a guess, the buttons are disabled: stop them looking clickable. */
+#choices button:disabled {
+  cursor: default;
+  background: #eee;
+  color: #555;
+}
+
+#error {
+  color: #c92a2a;
+}
+
+#result {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* The [hidden] attribute must win over display: block above. */
+[hidden] {
+  display: none !important;
+}
